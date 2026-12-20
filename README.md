@@ -8,4 +8,6 @@ Mom just learned to text: the one-liner, for the make.fun competition.
 
 Competition: https://make.fun/competitions/u-namduong-dev1809-mom-just-learned-to-text-the-one-f98f76f8
 
+Bounty: [https://make.fun/bounty/u-namduong-dev1809-mom-just-learned-to-text-the-one-f98f76f8](https://make.fun/bounty/u-namduong-dev1809-mom-just-learned-to-text-the-one-f98f76f8)
+
 Run `python3 main.py`; it writes the entry line to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`).
